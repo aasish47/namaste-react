@@ -1,8 +1,106 @@
-#heading{
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* #heading{
     color: red;
 }
 
 #parent, #child{
     border: 2px solid black;
     padding: 10px;
+} */
+
+.logo{
+    height: 80px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid black;
+    height: fit-content;
+}
+
+.nav-items > ul{
+    display: flex;
+    list-style: none;
+    padding: 0px 20px;
+}
+
+.nav-items > ul > li{
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid black;
+}
+
+.body{
+    border: 2px solid black;
+    margin: 2px;
+    padding: 2px;
+}
+
+.res-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.res-card{
+    border: 0.5px solid black;
+    width: 200px;
+    height: 250px;
+    margin: 4px;
+    padding: 5px;
+    position: relative;
+}
+
+.res-card:hover{
+    border: 2px solid black;
+}
+
+.res-title{
+    text-align: center;
+}
+
+.res-logo{
+    width: 100%;
+    height: 40%;
+}
+
+.res-body-head{
+    margin: 2px;
+}
+
+.res-body-desc{
+    display: flex;
+    margin: 4px;
+    justify-content: space-between;
+}
+
+.res-rating{
+    background-color: rgb(226, 192, 43);
+    border-radius: 5px;
+    width: fit-content;
+}
+
+.res-card-btn{
+    width: fit-content;
+    float: right;
+    right: 0;
+}
+
+.res-card-check-btn{
+    width: 100%;
+    /* margin: 6px; */
+    bottom: 0;
+}
+
+button{
+    cursor: pointer;
+}
+
+.filter-btn{
+    margin: 10px;
 }

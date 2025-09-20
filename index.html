@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="./index.css">
   </head>
   <body>
-    <h1>On TOP</h1>
+    <!-- <h1>On TOP</h1> -->
     <!-- the react can access only the root part and not things outside of it. -->
     <div id="root">
         <!-- 
@@ -16,9 +16,9 @@
         it will replace everything from here 
         with the code that is present inside react. 
         -->
-        <h1>Aasish is here</h1>
+        <!-- <h1>Aasish is here</h1> -->
     </div>
-    <h1>On Bottom</h1>
+    <!-- <h1>On Bottom</h1> -->
 
 
 
@@ -32,15 +32,20 @@
         you can't put this line on the top
         here order of the links matters.
      -->
-    <script
+
+
+    <!-- <script
       crossorigin
       src="https://unpkg.com/react@18/umd/react.development.js"
     ></script>
     <script
       crossorigin
       src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
-    ></script>
+    ></script> -->
 
-    <script src="./app.js"></script>
+    <script type="module" src="./src/App.js"></script>
   </body>
+  
+  
 </html>
+  <!-- -D means its telling the instller it's a dev dependency -->
