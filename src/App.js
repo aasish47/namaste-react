@@ -71,12 +71,17 @@
 // root.render(jsxHeading);
 // root.render(<HeadingComponent />);
 
-import React from "react";
+import React, { useContext } from "react";
 import ReactDOM from "react-dom/client";
 
 import Header from "./components/Header";
 import Body from "./components/Body";
-import { useState } from "react";
+import { Provider } from "react-redux";
+import { store } from "./state/store";
+import { createBrowserRouter, Outlet, RouterProvider } from "react-router";
+import About from "./components/About";
+import Error from "./components/Error";
+import Quotes from "./components/Quotes";
 
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
@@ -92,9 +97,36 @@ const AppLayout = () => {
   return (
     <div className="app">
       <Header />
-      <Body />
+      <Outlet />
     </div>
   );
 };
 
-root.render(<AppLayout />);
+const appRouter = createBrowserRouter([
+  {
+    path: "/",
+    element: <AppLayout/>,
+    children: [
+        {
+          path: "/",
+          element: <Body />,
+        },
+        {
+          path: "/about",
+          element: <About />,
+        },
+        {
+          path: "/quotes",
+          element: <Quotes />
+        },
+    ],
+    errorElement: <Error/>
+  },
+
+]);
+
+root.render(
+  <RouterProvider router={appRouter}/>
+  // <Provider store = {store}>
+  // </Provider>
+);

@@ -19,8 +19,10 @@
 .header{
     display: flex;
     justify-content: space-between;
+    align-items: center;
     border: 1px solid black;
     height: fit-content;
+    margin: 2px;
 }
 
 .nav-items > ul{
@@ -30,10 +32,17 @@
 }
 
 .nav-items > ul > li{
-    padding: 10px;
-    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     border: 2px solid black;
+    margin: 10px;
 }
+
+.nav-items :last-child{
+    border: none;
+}
+
 
 .body{
     border: 2px solid black;
@@ -103,4 +112,55 @@ button{
 
 .filter-btn{
     margin: 10px;
+}
+
+
+
+.darkThemeClass{
+    background-color: black;
+    color: white;
+}
+
+
+.lightThemeClass{
+    background-color: white;
+    color: black;
+}
+
+.nav-items :last-child>button{
+    padding: 5px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.quoteBody{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    /* height: 10vh; */
+    width: 20%;
+    padding: 20px;
+    margin: auto;
+    border: 2px solid black;
+}
+
+.quoteBody:first-child{
+    border: 2px solid black;
+    float: left;
+}
+
+.quoteContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80vw;
+    height: 80vh;
+    /* border: 2px solid black; */
+    margin: auto;
+}
+
+.link-decoration{
+    text-decoration: none;
+    padding: 10px;
 }

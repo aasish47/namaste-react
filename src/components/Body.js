@@ -1,6 +1,6 @@
 import RestrauntCard from "./RestrauntCard";
 import restaurants from "./RestrauntData";
-import { useEffect, useState } from "react";
+import { useState, useEffect } from "react";
 
 
 const dataAdded = {
@@ -18,26 +18,9 @@ const Body = () => {
   const [listOfRestraunts,setListOfRestraunts] = useState(restaurants);
   console.log(listOfRestraunts);
 
-
-    console.time('filter array');
-
-    useEffect(()=>{
-      fetchData();
-    },[]);
-
-    console.timeEnd('filter array');
-
-    const fetchData = async () =>{
-      const API_DATA = await fetch("https://aot-api.vercel.app/quote");
-      
-      const json = await API_DATA.json();
-      console.log(json);
-    };
-
     
     // Normal JS variable
     // let listOfRestraunts = restaurants;
-
   return (
     <div className="body">
         <div className="filter">
